@@ -1,0 +1,8 @@
+[
+  {
+    "key": "SATYAM",
+    "max_devices": "100000",
+    "expiry": "01-01-2099",
+    "allow_offline": true
+  }
+]
